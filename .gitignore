@@ -1,0 +1,69 @@
+# ==============================================================================
+# .gitignore — Files git should NEVER track
+# ==============================================================================
+# Why this matters: anything containing secrets, build outputs, or local-only
+# data must stay out of version control. Once a secret is committed, it lives
+# in git history forever — even if you "delete" it later.
+
+# ----- Environment variables (CRITICAL: never commit these) -----
+.env
+.env.local
+.env.*.local
+*.env
+
+# ----- Python -----
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+.venv/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# ----- Node / Next.js -----
+node_modules/
+.next/
+out/
+build/
+dist/
+*.tsbuildinfo
+next-env.d.ts
+
+# ----- IDE / Editor -----
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# ----- Logs -----
+*.log
+logs/
+npm-debug.log*
+yarn-debug.log*
+
+# ----- Uploaded user files (local dev only) -----
+backend/uploads/
+uploads/
+
+# ----- Database -----
+*.db
+*.sqlite
+postgres_data/
+
+# ----- OS files -----
+Thumbs.db
+.DS_Store
+
+# dev docs
+structure
+first_part.md
+requirements.txt
+requirements-dev.txt
+
